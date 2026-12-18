@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Звіт. Мусієнко Владислав, ІО-44</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><h1>Звіт за проєктами</h1><p>з дисципліни «Веборієнтовані технології. Frontend розробка»</p><p><b>Виконавець:</b> студент групи ІО-44, ФІОТ, Мусієнко Владислав</p><p><b>Викладач:</b> Світлана Проскура</p><p>2026</p></div><img src="image/me.jpg" alt="Фото студента"></header>
+<div class="layout"><nav><a href="#info">Загальні відомості</a><a href="#js">HTML + CSS + JS</a><a href="#react">React</a><a href="#eco">EcoTote (команда)</a><a href="#meb">Меблерія (команда)</a><a href="#harm">Harmoniq (команда)</a><a href="#end">Висновки</a></nav>
+<main><section id="info"><h2>Загальні відомості</h2>
+<h3>Тема</h3><p>Розробка клієнтської частини веб-застосунків: від верстки та нативного JavaScript до React і TypeScript.</p>
+<h3>Мета</h3><p>Узагальнити проєкти, виконані під час навчання на курсі Fullstack-розробки GoIT, показати застосовані в них технології дисципліни та особистий внесок у командні роботи.</p>
+<h3>Підстава</h3><p>За погодженням з викладачем дисципліна зараховується на основі проєктів, виконаних на курсах. Сертифікат надано викладачу окремо.</p>
+<h3>Перелік проєктів</h3><table><tr><th>Проєкт</th><th>Тип</th><th>Стек</th><th>Посилання</th></tr><tr><td>Пошук зображень</td><td>індивідуальний</td><td>HTML, CSS, JavaScript, Vite</td><td><a href="https://github.com/Mysa-vlad/goit-js-hw-11" target="_blank" rel="noopener">код</a>, <a href="https://mysa-vlad.github.io/goit-js-hw-11/" target="_blank" rel="noopener">сайт</a></td></tr><tr><td>React Movies</td><td>індивідуальний</td><td>React, TypeScript, Vite</td><td><a href="https://github.com/Mysa-vlad/03-react-movies" target="_blank" rel="noopener">код</a>, <a href="https://03-react-movies-tau-black.vercel.app" target="_blank" rel="noopener">сайт</a></td></tr><tr><td>EcoTote</td><td>командний</td><td>HTML, CSS, Vite</td><td><a href="https://github.com/KozhanSerhii/project-team12" target="_blank" rel="noopener">код</a>, <a href="https://kozhanserhii.github.io/project-team12/" target="_blank" rel="noopener">сайт</a></td></tr><tr><td>Меблерія</td><td>командний</td><td>HTML, CSS, JavaScript, Vite</td><td><a href="https://github.com/anna-gri7/project_group9" target="_blank" rel="noopener">код</a>, <a href="https://anna-gri7.github.io/project_group9/" target="_blank" rel="noopener">сайт</a></td></tr><tr><td>Harmoniq</td><td>командний</td><td>Next.js, React, TypeScript</td><td><a href="https://github.com/TarasBilyi/cheerful-squirrels-front" target="_blank" rel="noopener">код</a>, <a href="https://harmoniq-sage.vercel.app" target="_blank" rel="noopener">сайт</a></td></tr></table></section><section id="js"><h2>Індивідуальний проєкт HTML + CSS + JS: «Пошук зображень»</h2><h3>1. Тема та посилання</h3><p>Вебзастосунок для пошуку фотографій через Pixabay API з галереєю та переглядом у модальному вікні.</p><ul><li>Репозиторій: <a href="https://github.com/Mysa-vlad/goit-js-hw-11" target="_blank" rel="noopener">https://github.com/Mysa-vlad/goit-js-hw-11</a></li><li>Жива сторінка: <a href="https://mysa-vlad.github.io/goit-js-hw-11/" target="_blank" rel="noopener">https://mysa-vlad.github.io/goit-js-hw-11/</a></li></ul><h3>2. Стек технологій</h3><ul><li><b>HTML5, CSS3</b>: розмітка форми, галереї, індикатора завантаження</li><li><b>JavaScript (ES-модулі)</b>: логіка застосунку</li><li><b>Axios</b>: HTTP-запити</li><li><b>SimpleLightbox</b>: перегляд великого зображення</li><li><b>iziToast</b>: сповіщення</li><li><b>Vite, GitHub Actions, GitHub Pages</b>: збирання та публікація</li></ul><h3>3. Опис бізнес-логіки</h3><p>Користувач вводить ключове слово й надсилає форму. Порожній запит відхиляється з попередженням. Для коректного запиту попередні результати очищуються, з'являється індикатор завантаження, і застосунок звертається до Pixabay. Знайдені зображення виводяться картками з кількістю вподобань, переглядів, коментарів і завантажень. Якщо нічого не знайдено або сталася помилка, користувач бачить сповіщення.</p><h3>4. Use-case діаграма</h3><svg class="uml" viewBox="0 0 640 280" role="img" aria-label="Use-case діаграма: Пошук зображень"><rect x="200" y="6" width="430" height="268" fill="none" stroke="#444"/><text x="415" y="26" text-anchor="middle" font-weight="bold">Пошук зображень</text><g stroke="#222" fill="none" stroke-width="1.5"><circle cx="70" cy="112.0" r="11"/><path d="M70 123.0V158.0M48 136.0H92M70 158.0L52 182.0M70 158.0L88 182.0"/></g><text x="70" y="202.0" text-anchor="middle">Користувач</text><line x1="95" y1="140.0" x2="235" y2="58" stroke="#777"/><ellipse cx="415" cy="58" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="63" text-anchor="middle">Ввести пошуковий запит</text><line x1="95" y1="140.0" x2="235" y2="104" stroke="#777"/><ellipse cx="415" cy="104" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="109" text-anchor="middle">Переглянути галерею результатів</text><line x1="95" y1="140.0" x2="235" y2="150" stroke="#777"/><ellipse cx="415" cy="150" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="155" text-anchor="middle">Переглянути статистику зображення</text><line x1="95" y1="140.0" x2="235" y2="196" stroke="#777"/><ellipse cx="415" cy="196" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="201" text-anchor="middle">Відкрити велике зображення</text><line x1="95" y1="140.0" x2="235" y2="242" stroke="#777"/><ellipse cx="415" cy="242" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="247" text-anchor="middle">Отримати сповіщення про помилку</text></svg><h3>5. Функціональні та нефункціональні вимоги</h3><p><b>Функціональні:</b></p><ul><li>пошук зображень за ключовим словом</li><li>перевірка порожнього запиту</li><li>відображення карток зі статистикою</li><li>перегляд великого зображення з гортанням</li><li>повідомлення про порожній результат і помилку мережі</li></ul><p><b>Нефункціональні:</b></p><ul><li>поділ коду на модулі за відповідальністю</li><li>інформування про завантаження</li><li>безпечний пошук (<code>safesearch</code>)</li><li>автоматична публікація після оновлення гілки <code>main</code></li></ul><h3>6. Файлова структура</h3><pre><code>src/
+├── index.html               розмітка сторінки
+├── main.js                  обробка форми, керування сценарієм
+├── css/                     reset, base, container, styles
+└── js/
+    ├── pixabay-api.js       запити до Pixabay API
+    └── render-functions.js  рендер галереї, індикатор завантаження
+vite.config.js
+.github/workflows/deploy.yml</code></pre><h3>7. Опис модулів кодової бази</h3><ul><li><code>pixabay-api.js</code>: функція <code>getImagesByQuery</code> формує параметри запиту й повертає проміс із даними.</li><li><code>render-functions.js</code>: створює розмітку через <code>map</code> і <code>join</code>, оновлює SimpleLightbox, керує індикатором.</li><li><code>main.js</code>: пов'язує події форми, запит і відображення через ланцюжок <code>then / catch / finally</code>.</li></ul><p class="cap"><b>Лістинг.</b> обробка пошуку, <code>main.js</code></p><pre><code>function handleSearch(event) {
+  event.preventDefault();
+  
+  const query = event.currentTarget.elements[&#x27;search-text&#x27;].value.trim();
+
+  if (query === &quot;&quot;) {
+    iziToast.warning({
+      message: &#x27;Please enter a search query!&#x27;,
+      position: &#x27;topRight&#x27;
+    });
+    return;
+  }
+
+  clearGallery();
+  showLoader();
+
+  getImagesByQuery(query)
+    .then(data =&gt; {
+      if (data.hits.length === 0) {
+        iziToast.error({
+          message: &#x27;Sorry, there are no images matching your search query. Please try again!&#x27;,
+          position: &#x27;topRight&#x27;
+        });
+        return;
+      }
+      createGallery(data.hits);
+    })
+    .catch(error =&gt; {
+      console.error(error);
+      iziToast.error({
+        message: &#x27;Something went wrong. Please try again later.&#x27;,
+        position: &#x27;topRight&#x27;
+      });
+    })
+    .finally(() =&gt; {
+      hideLoader();
+      event.target.reset();
+    });
+}</code></pre><p class="cap"><b>Лістинг.</b> рендер галереї, <code>render-functions.js</code></p><pre><code>export function createGallery(images) {
+  const markup = images
+    .map(
+      ({ webformatURL, largeImageURL, tags, likes, views, comments, downloads }) =&gt; `
+    &lt;li class=&quot;gallery-item&quot;&gt;
+      &lt;a class=&quot;gallery-link&quot; href=&quot;${largeImageURL}&quot;&gt;
+        &lt;img class=&quot;gallery-image&quot; src=&quot;${webformatURL}&quot; alt=&quot;${tags}&quot; /&gt;
+      &lt;/a&gt;
+      &lt;div class=&quot;info&quot;&gt;
+        &lt;div class=&quot;info-item&quot;&gt;&lt;b&gt;Likes&lt;/b&gt;&lt;span&gt;${likes}&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;info-item&quot;&gt;&lt;b&gt;Views&lt;/b&gt;&lt;span&gt;${views}&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;info-item&quot;&gt;&lt;b&gt;Comments&lt;/b&gt;&lt;span&gt;${comments}&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;info-item&quot;&gt;&lt;b&gt;Downloads&lt;/b&gt;&lt;span&gt;${downloads}&lt;/span&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/li&gt;`
+    )
+    .join(&#x27;&#x27;);
+
+  galleryContainer.innerHTML = markup;
+  lightbox.refresh();
+}</code></pre><h3>8. Результат роботи</h3><figure><img src="image/hw11-gallery.jpg" alt="Результати пошуку за запитом «mountains»"><figcaption>Результати пошуку за запитом «mountains»</figcaption></figure><figure><img src="image/hw11-lightbox.jpg" alt="Перегляд зображення в SimpleLightbox"><figcaption>Перегляд зображення в SimpleLightbox</figcaption></figure><figure><img src="image/hw11-notfound.jpg" alt="Сповіщення про відсутність результатів"><figcaption>Сповіщення про відсутність результатів</figcaption></figure><h3>9. Розвиток проєкту</h3><p>У наступній версії (<a href="https://github.com/Mysa-vlad/goit-js-hw-12" target="_blank" rel="noopener">код</a>, <a href="https://mysa-vlad.github.io/goit-js-hw-12/" target="_blank" rel="noopener">сайт</a>) запити переписано на <code>async/await</code>, додано пагінацію по 15 зображень кнопкою «load more», плавне прокручування та повідомлення про кінець колекції.</p><p class="cap"><b>Лістинг.</b> довантаження сторінок, <code>goit-js-hw-12/src/main.js</code></p><pre><code>loadMoreBtn.addEventListener(&#x27;click&#x27;, async () =&gt; {
+  page += 1; 
+  hideLoadMoreButton();
+  showLoader();
+
+  try {
+    const data = await getImagesByQuery(currentQuery, page);
+    
+    createGallery(data.hits);
+    
+  
+    smoothScroll();
+
+    const totalPages = Math.ceil(data.totalHits / perPage);
+
+    if (page &gt;= totalPages) {
+      hideLoadMoreButton();
+      iziToast.info({ message: &quot;We&#x27;re sorry, but you&#x27;ve reached the end of search results.&quot; });
+    } else {
+      showLoadMoreButton();
+    }
+  } catch (error) {
+    console.error(error);
+    iziToast.error({ message: &#x27;Failed to load more images. Check your connection.&#x27; });
+  } finally {
+    hideLoader();
+  }
+});</code></pre><figure><img src="image/hw12-loadmore.jpg" alt="Галерея після довантаження другої сторінки"><figcaption>Галерея після довантаження другої сторінки</figcaption></figure><h3>10. Висновки</h3><p>Закріплено роботу з DOM, подіями, промісами, REST API та ES-модулями. Поділ на модулі запитів, відображення й керування дав змогу додати пагінацію без переписування всього застосунку.</p></section><section id="react"><h2>Індивідуальний проєкт із використанням React: «React Movies»</h2><h3>1. Тема та посилання</h3><p>Застосунок для пошуку фільмів у базі TMDB з переглядом детальної інформації.</p><ul><li>Репозиторій: <a href="https://github.com/Mysa-vlad/03-react-movies" target="_blank" rel="noopener">https://github.com/Mysa-vlad/03-react-movies</a></li><li>Жива сторінка: <a href="https://03-react-movies-tau-black.vercel.app" target="_blank" rel="noopener">https://03-react-movies-tau-black.vercel.app</a></li></ul><h3>2. Стек технологій</h3><ul><li><b>React 19</b>: компонентний інтерфейс</li><li><b>TypeScript</b>: типізація даних і пропсів</li><li><b>Axios</b>: запити до TMDB API</li><li><b>CSS Modules</b>: ізольовані стилі компонентів</li><li><b>react-hot-toast</b>: сповіщення</li><li><b>Vite, ESLint, Vercel</b>: збирання, перевірка коду, розгортання</li></ul><h3>3. Опис бізнес-логіки</h3><p>Користувач шукає фільм за назвою. На час запиту показується повідомлення про завантаження, після чого виводиться сітка постерів. Клік по картці відкриває модальне вікно з описом, датою виходу та рейтингом. Вікно закривається кнопкою, кліком по фону або клавішею Escape.</p><h3>4. Use-case діаграма</h3><svg class="uml" viewBox="0 0 640 280" role="img" aria-label="Use-case діаграма: React Movies"><rect x="200" y="6" width="430" height="268" fill="none" stroke="#444"/><text x="415" y="26" text-anchor="middle" font-weight="bold">React Movies</text><g stroke="#222" fill="none" stroke-width="1.5"><circle cx="70" cy="112.0" r="11"/><path d="M70 123.0V158.0M48 136.0H92M70 158.0L52 182.0M70 158.0L88 182.0"/></g><text x="70" y="202.0" text-anchor="middle">Користувач</text><line x1="95" y1="140.0" x2="235" y2="58" stroke="#777"/><ellipse cx="415" cy="58" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="63" text-anchor="middle">Знайти фільм за назвою</text><line x1="95" y1="140.0" x2="235" y2="104" stroke="#777"/><ellipse cx="415" cy="104" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="109" text-anchor="middle">Переглянути список фільмів</text><line x1="95" y1="140.0" x2="235" y2="150" stroke="#777"/><ellipse cx="415" cy="150" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="155" text-anchor="middle">Відкрити деталі фільму</text><line x1="95" y1="140.0" x2="235" y2="196" stroke="#777"/><ellipse cx="415" cy="196" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="201" text-anchor="middle">Закрити модальне вікно</text><line x1="95" y1="140.0" x2="235" y2="242" stroke="#777"/><ellipse cx="415" cy="242" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="247" text-anchor="middle">Отримати сповіщення про помилку</text></svg><h3>5. Функціональні та нефункціональні вимоги</h3><p><b>Функціональні:</b></p><ul><li>пошук фільмів за назвою</li><li>перевірка порожнього запиту</li><li>виведення сітки постерів</li><li>перегляд опису, дати виходу та рейтингу</li><li>обробка станів завантаження, помилки й порожнього результату</li></ul><p><b>Нефункціональні:</b></p><ul><li>статична типізація</li><li>ізоляція стилів</li><li>відкладене завантаження зображень (<code>loading="lazy"</code>)</li><li>токен API задається змінною середовища, а не в коді репозиторію</li><li>атрибути доступності модального вікна (<code>role="dialog"</code>, <code>aria-modal</code>)</li></ul><h3>6. Файлова структура</h3><pre><code>src/
+├── main.tsx               точка входу
+├── components/
+│   ├── App/               стан застосунку
+│   ├── SearchBar/         форма пошуку
+│   ├── MovieGrid/         сітка фільмів
+│   ├── MovieModal/        вікно з деталями
+│   ├── Loader/            стан завантаження
+│   └── ErrorMessage/      повідомлення про помилку
+├── services/movieService.ts   запити до TMDB
+└── types/movie.ts             інтерфейс Movie</code></pre><h3>7. Опис модулів кодової бази</h3><ul><li><code>App</code>: зберігає у <code>useState</code> список фільмів, стани завантаження й помилки та вибраний фільм.</li><li><code>SearchBar</code>: отримує дані через <code>FormData</code> у form action і передає запит через проп <code>onSubmit</code>.</li><li><code>MovieGrid</code>: виводить список і повідомляє про вибір через <code>onSelect</code>.</li><li><code>MovieModal</code>: рендериться через <code>createPortal</code>; <code>useEffect</code> додає обробник Escape, блокує прокручування та прибирає їх при закритті.</li><li><code>movieService</code>: типізований запит до TMDB.</li></ul><p class="cap"><b>Лістинг.</b> пошук і керування станами, <code>App.tsx</code></p><pre><code>  const handleSearch = async (query: string) =&gt; {
+    setMovies([]); // Очищення колекції при новому пошуку
+    setError(false);
+    setIsLoading(true);
+
+    try {
+      const data = await fetchMovies(query);
+      
+      if (data.results.length === 0) {
+        toast(&#x27;No movies found for your request.&#x27;, { icon: &#x27;🍿&#x27; });
+      } else {
+        setMovies(data.results);
+      }
+    } catch (err) {
+        console.error(err);
+      setError(true);
+    } finally {
+      setIsLoading(false);
+    }
+  };</code></pre><p class="cap"><b>Лістинг.</b> ефект модального вікна, <code>MovieModal.tsx</code></p><pre><code>  useEffect(() =&gt; {
+    const handleKeyDown = (e: KeyboardEvent) =&gt; {
+      if (e.key === &#x27;Escape&#x27;) {
+        onClose();
+      }
+    };
+
+    document.body.style.overflow = &#x27;hidden&#x27;;
+    window.addEventListener(&#x27;keydown&#x27;, handleKeyDown);
+
+    return () =&gt; {
+      document.body.style.overflow = &#x27;&#x27;;
+      window.removeEventListener(&#x27;keydown&#x27;, handleKeyDown);
+    };
+  }, [onClose]);</code></pre><h3>8. Результат роботи</h3><figure><img src="image/movies-grid.jpg" alt="Результати пошуку за запитом «batman»"><figcaption>Результати пошуку за запитом «batman»</figcaption></figure><figure><img src="image/movies-modal.jpg" alt="Модальне вікно з деталями фільму"><figcaption>Модальне вікно з деталями фільму</figcaption></figure><h3>9. Висновки</h3><p>Опановано декомпозицію інтерфейсу на компоненти, передавання даних через пропси, хуки <code>useState</code> та <code>useEffect</code>, портали й типізацію відповідей API.</p></section><section id="eco"><h2>Командний проєкт: «EcoTote»</h2><h3>1. Назва команди</h3><p>project-team12</p><h3>2. Тема та посилання</h3><p>Адаптивна односторінкова сторінка магазину екологічних сумок.</p><ul><li>Репозиторій: <a href="https://github.com/KozhanSerhii/project-team12" target="_blank" rel="noopener">https://github.com/KozhanSerhii/project-team12</a></li><li>Жива сторінка: <a href="https://kozhanserhii.github.io/project-team12/" target="_blank" rel="noopener">https://kozhanserhii.github.io/project-team12/</a></li></ul><h3>3. Стек технологій</h3><p>HTML5, CSS3, Vite, vite-plugin-html-inject, PostCSS, modern-normalize, GitHub Pages.</p><h3>4. Склад команди</h3><p>KozhanSerhii, juliaofaragon-lab (Julia Aragon), Kit_Kat, Katargina, ValentynaN, Igor Brovchuk, VolodymyrTryhub, FinJex, <b>Мусієнко Владислав</b>.</p><p class="note">Склад наведено за авторами комітів у репозиторії.</p><h3>5. Моя роль</h3><p>Розробник секції Hero: розмітка, адаптивні стилі, підготовка зображень.</p><h3>6. Опис бізнес-логіки</h3><p>Сторінка знайомить відвідувача з брендом, перевагами й асортиментом. Hero-секція пояснює пропозицію та кнопкою «Купити зараз» веде до асортименту.</p><h3>7. Use-case діаграма</h3><svg class="uml" viewBox="0 0 640 280" role="img" aria-label="Use-case діаграма: EcoTote"><rect x="200" y="6" width="430" height="268" fill="none" stroke="#444"/><text x="415" y="26" text-anchor="middle" font-weight="bold">EcoTote</text><g stroke="#222" fill="none" stroke-width="1.5"><circle cx="70" cy="112.0" r="11"/><path d="M70 123.0V158.0M48 136.0H92M70 158.0L52 182.0M70 158.0L88 182.0"/></g><text x="70" y="202.0" text-anchor="middle">Відвідувач</text><line x1="95" y1="140.0" x2="235" y2="58" stroke="#777"/><ellipse cx="415" cy="58" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="63" text-anchor="middle">Ознайомитися з брендом</text><line x1="95" y1="140.0" x2="235" y2="104" stroke="#777"/><ellipse cx="415" cy="104" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="109" text-anchor="middle">Перейти до асортименту</text><line x1="95" y1="140.0" x2="235" y2="150" stroke="#777"/><ellipse cx="415" cy="150" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="155" text-anchor="middle">Переглянути галерею</text><line x1="95" y1="140.0" x2="235" y2="196" stroke="#777"/><ellipse cx="415" cy="196" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="201" text-anchor="middle">Прочитати відгуки</text><line x1="95" y1="140.0" x2="235" y2="242" stroke="#777"/><ellipse cx="415" cy="242" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="247" text-anchor="middle">Знайти контакти</text></svg><h3>8. Функціональні та нефункціональні вимоги</h3><p><b>Функціональні:</b> навігація якорями, перехід до асортименту, перегляд галереї та відгуків.</p><p><b>Нефункціональні:</b> адаптивність для мобільних, планшетів (від 768px) і десктопів (від 1440px), зображення для звичайних і Retina-екранів.</p><h3>9. Файлова структура</h3><pre><code>src/
+├── index.html      підключення секцій
+├── partials/       header, <b>hero</b>, about, advantages, assortment,
+│                   gallery, feedbacks, support, footer
+├── css/            окремий файл стилів для кожної секції
+└── img/            зображення та іконки</code></pre><h3>10. Опис модулів: моя частина</h3><p><code>partials/hero.html</code> і <code>css/hero.css</code>. Елемент <code>picture</code> обирає зображення за шириною екрана та щільністю пікселів. Розкладка змінюється з колонки на рядок через flexbox і медіазапити. Вагу зображень було зменшено: наприклад, десктопне з 641 КБ до 56 КБ.</p><p class="cap"><b>Лістинг.</b> адаптивне зображення, <code>hero.html</code></p><pre><code>&lt;picture class=&quot;hero-picture&quot;&gt;
+    &lt;source
+        media=&quot;(min-width: 1440px)&quot;
+        srcset=&quot;/img/hero-section/hero-banner-desktop.jpg 1x, /img/hero-section/hero-banner-desktop2x.jpg 2x&quot;
+    /&gt;
+
+    &lt;source
+        media=&quot;(min-width: 768px)&quot;
+        srcset=&quot;/img/hero-section/hero-banner-tablet.jpg 1x, /img/hero-section/hero-banner-tablet2x.jpg 2x&quot;
+    /&gt;
+
+    &lt;img
+        src=&quot;./img/hero/hero-mobile.jpg&quot;
+        srcset=&quot;/img/hero-section/hero-banner-mobile.jpg 1x, /img/hero-section/hero-banner-mobile2x.jpg 2x&quot;
+        alt=&quot;Набір бавовняних еко-сумок різних кольорів: молочна, бежева та зелена&quot;
+        class=&quot;hero-image&quot;
+    /&gt;
+&lt;/picture&gt;</code></pre><figure><img src="image/ecotote-hero.jpg" alt="Hero-секція EcoTote, десктоп"><figcaption>Hero-секція EcoTote, десктоп</figcaption></figure><div class="mob"><figure><img src="image/ecotote-hero-mobile.jpg" alt="Hero-секція EcoTote, мобільна версія"><figcaption>Hero-секція EcoTote, мобільна версія</figcaption></figure></div><h3>11. Висновки</h3><p>Отримано досвід командної верстки за макетом, роботи з гілками Git, адаптивними зображеннями та медіазапитами.</p></section><section id="meb"><h2>Командний проєкт: «Меблерія»</h2><h3>1. Назва команди</h3><p>project_group9</p><h3>2. Тема та посилання</h3><p>Інтернет-магазин меблів із каталогом, деталями товару й оформленням замовлення.</p><ul><li>Репозиторій: <a href="https://github.com/anna-gri7/project_group9" target="_blank" rel="noopener">https://github.com/anna-gri7/project_group9</a></li><li>Жива сторінка: <a href="https://anna-gri7.github.io/project_group9/" target="_blank" rel="noopener">https://anna-gri7.github.io/project_group9/</a></li></ul><h3>3. Стек технологій</h3><p>HTML5, CSS3, JavaScript, Vite, Axios, Swiper, accordion-js, raty-js, iziToast, GitHub Pages.</p><h3>4. Склад команди</h3><p>anna-gri7 (Anna), acenickace, Olena Tatarchenko, Yurii, Kit_Kat, Oleksandr, alinasavuyk, Kozhan Serhii, <b>Мусієнко Владислав</b>.</p><p class="note">Склад наведено за авторами комітів у репозиторії.</p><h3>5. Моя роль</h3><p>Розробник секції Hero та модального вікна з деталями товару, включно із запитом до API.</p><h3>6. Опис бізнес-логіки</h3><p>Покупець переглядає каталог, фільтрує меблі за категоріями й відкриває деталі товару. У вікні він бачить фото, ціну, рейтинг, розміри, обирає колір і переходить до форми замовлення. Дані надходять із сервера Furniture Store API.</p><h3>7. Use-case діаграма</h3><svg class="uml" viewBox="0 0 640 326" role="img" aria-label="Use-case діаграма: Меблерія"><rect x="200" y="6" width="430" height="314" fill="none" stroke="#444"/><text x="415" y="26" text-anchor="middle" font-weight="bold">Меблерія</text><g stroke="#222" fill="none" stroke-width="1.5"><circle cx="70" cy="135.0" r="11"/><path d="M70 146.0V181.0M48 159.0H92M70 181.0L52 205.0M70 181.0L88 205.0"/></g><text x="70" y="225.0" text-anchor="middle">Покупець</text><line x1="95" y1="163.0" x2="235" y2="58" stroke="#777"/><ellipse cx="415" cy="58" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="63" text-anchor="middle">Переглянути каталог меблів</text><line x1="95" y1="163.0" x2="235" y2="104" stroke="#777"/><ellipse cx="415" cy="104" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="109" text-anchor="middle">Відфільтрувати за категорією</text><line x1="95" y1="163.0" x2="235" y2="150" stroke="#777"/><ellipse cx="415" cy="150" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="155" text-anchor="middle">Відкрити деталі товару</text><line x1="95" y1="163.0" x2="235" y2="196" stroke="#777"/><ellipse cx="415" cy="196" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="201" text-anchor="middle">Вибрати колір</text><line x1="95" y1="163.0" x2="235" y2="242" stroke="#777"/><ellipse cx="415" cy="242" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="247" text-anchor="middle">Оформити замовлення</text><line x1="95" y1="163.0" x2="235" y2="288" stroke="#777"/><ellipse cx="415" cy="288" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="293" text-anchor="middle">Прочитати відгуки</text></svg><h3>8. Функціональні та нефункціональні вимоги</h3><p><b>Функціональні:</b> каталог із пагінацією та категоріями, модальне вікно товару, вибір кольору, форма замовлення, відгуки, часті питання.</p><p><b>Нефункціональні:</b> адаптивність (375px, 768px, 1440px), модульна структура, індикатор завантаження, зрозумілі сповіщення про помилки.</p><h3>9. Файлова структура</h3><pre><code>src/
+├── index.html, main.js
+├── partials/   header, mobile-menu, <b>hero-section</b>, furniture-list-section,
+│               about-us-section, faq-section, feedback-section,
+│               <b>furniture-details-modal</b>, order-modal, loader, footer
+├── js/         <b>api</b>, furniture-list, <b>furniture-details-modal</b>, order-modal,
+│               feedback, faq-accordion, mobile-menu, loader, back-to-top
+├── css/        стилі для кожної секції
+└── img/</code></pre><p class="note">Жирним виділено файли, у розробці яких я брав участь.</p><h3>10. Опис модулів: моя частина</h3><ul><li><code>hero-section</code>: розмітка та адаптивні стилі з фоновими зображеннями для різних екранів.</li><li><code>api.js</code>: функція <code>getFurnitureById</code> для отримання одного товару.</li><li><code>furniture-details-modal</code>: розмітка, стилі та логіка вікна: головне фото й мініатюри, рейтинг із округленням до половини зірки, вибір кольору, закриття кнопкою, фоном або Escape. Окремі частини файлу допрацьовував інший учасник команди.</li></ul><p class="cap"><b>Лістинг.</b> запит товару, <code>api.js</code></p><pre><code>export async function getFurnitureById(id) {
+  try {
+    const { data } = await axios.get(`/furnitures/${id}`);
+    return data;
+  } catch (error) {
+    console.error(&#x27;API Error:&#x27;, error.response?.status, error.message);
+    iziToast.show({
+        message: `Помилка при завантажені деталей товару: ${error}`,
+        color: &#x27;red&#x27;,
+        position: &#x27;topRight&#x27;,
+    });
+    return null;
+  }
+}</code></pre><p class="cap"><b>Лістинг.</b> мініатюри товару, <code>furniture-details-modal.js</code></p><pre><code>function renderThumbnails() {
+  refs.thumbnailsList.innerHTML = &#x27;&#x27;;
+
+  furniture.images?.forEach((image, index) =&gt; {
+    if (index === currentIndex) return;
+
+    const li = document.createElement(&#x27;li&#x27;);
+    li.className = &#x27;furniture-thumbnail&#x27;;
+
+    li.innerHTML = `
+      &lt;img src=&quot;${image}&quot; alt=&quot;Thumbnail ${index + 1}&quot;&gt;
+    `;
+
+    li.addEventListener(&#x27;click&#x27;, () =&gt; {
+      currentIndex = index;
+      refs.mainImage.src = image;
+      renderThumbnails();
+    });
+
+    refs.thumbnailsList.appendChild(li);
+  });
+}
+
+renderThumbnails();</code></pre><figure><img src="image/mebleria-hero.jpg" alt="Hero-секція «Меблерії», десктоп"><figcaption>Hero-секція «Меблерії», десктоп</figcaption></figure><figure><img src="image/mebleria-modal.jpg" alt="Модальне вікно з деталями товару"><figcaption>Модальне вікно з деталями товару</figcaption></figure><div class="mob"><figure><img src="image/mebleria-hero-mobile.jpg" alt="Hero-секція «Меблерії», мобільна версія"><figcaption>Hero-секція «Меблерії», мобільна версія</figcaption></figure></div><h3>11. Висновки</h3><p>Набуто досвіду роботи з REST API в команді, динамічного створення елементів DOM та узгодження свого модуля з каталогом і формою замовлення, які розробляли інші учасники.</p></section><section id="harm"><h2>Командний проєкт із використанням React: «Harmoniq»</h2><h3>1. Назва команди</h3><p>Cheerful Squirrels</p><h3>2. Тема та посилання</h3><p>Платформа для читання та публікації статей з авторами, підписками й особистим профілем.</p><ul><li>Репозиторій: <a href="https://github.com/TarasBilyi/cheerful-squirrels-front" target="_blank" rel="noopener">https://github.com/TarasBilyi/cheerful-squirrels-front</a></li><li>Жива сторінка: <a href="https://harmoniq-sage.vercel.app" target="_blank" rel="noopener">https://harmoniq-sage.vercel.app</a></li></ul><p class="note">На момент підготовки звіту (18.12.2026) головна сторінка повертала помилку сервера 500, тому скриншот не додано.</p><h3>3. Стек технологій</h3><p>Next.js 16 (App Router), React 19, TypeScript, TanStack Query, Zustand, Axios, Formik, Yup, Tiptap, CSS Modules, Vercel.</p><h3>4. Склад команди</h3><p>Taras Bilyi, Serhii Kolesnyk, bohdan, Tanya Tychynska, Valentyn, Oleksandr_Kobzar, Snizhana Tanasiv, alinasavuyk, prusovoleksii-ux, BelSerhij, <b>Мусієнко Владислав</b>.</p><p class="note">Склад наведено за авторами комітів у репозиторії.</p><h3>5. Моя роль</h3><p>Розробник секції «Top Creators» на головній сторінці та початкової версії модального вікна помилки збереження статті.</p><h3>6. Опис бізнес-логіки</h3><p>Гість читає статті та переглядає авторів. Зареєстрований користувач створює, редагує й видаляє власні статті, зберігає чужі, підписується на авторів і керує профілем. Секція «Top Creators» показує до шести авторів і веде на сторінку всіх авторів.</p><h3>7. Use-case діаграма</h3><svg class="uml" viewBox="0 0 640 326" role="img" aria-label="Use-case діаграма: Harmoniq"><rect x="200" y="6" width="430" height="314" fill="none" stroke="#444"/><text x="415" y="26" text-anchor="middle" font-weight="bold">Harmoniq</text><g stroke="#222" fill="none" stroke-width="1.5"><circle cx="70" cy="135.0" r="11"/><path d="M70 146.0V181.0M48 159.0H92M70 181.0L52 205.0M70 181.0L88 205.0"/></g><text x="70" y="225.0" text-anchor="middle">Користувач</text><line x1="95" y1="163.0" x2="235" y2="58" stroke="#777"/><ellipse cx="415" cy="58" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="63" text-anchor="middle">Читати статті</text><line x1="95" y1="163.0" x2="235" y2="104" stroke="#777"/><ellipse cx="415" cy="104" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="109" text-anchor="middle">Переглянути авторів</text><line x1="95" y1="163.0" x2="235" y2="150" stroke="#777"/><ellipse cx="415" cy="150" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="155" text-anchor="middle">Зареєструватися або увійти</text><line x1="95" y1="163.0" x2="235" y2="196" stroke="#777"/><ellipse cx="415" cy="196" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="201" text-anchor="middle">Створити чи редагувати статтю</text><line x1="95" y1="163.0" x2="235" y2="242" stroke="#777"/><ellipse cx="415" cy="242" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="247" text-anchor="middle">Зберегти статтю</text><line x1="95" y1="163.0" x2="235" y2="288" stroke="#777"/><ellipse cx="415" cy="288" rx="180" ry="19" fill="#eef4ff" stroke="#36c"/><text x="415" y="293" text-anchor="middle">Підписатися на автора</text></svg><h3>8. Функціональні та нефункціональні вимоги</h3><p><b>Функціональні:</b> автентифікація, керування статтями, збережені статті, підписки, профіль з аватаром.</p><p><b>Нефункціональні:</b> серверний рендеринг, кешування запитів, світла й темна теми, адаптивність, типізація.</p><h3>9. Файлова структура</h3><pre><code>app/          маршрути Next.js: автентифікація, профіль, статті, автори, api
+components/   UI-компоненти, зокрема <b>Creators</b>
+hooks/        власні хуки
+lib/          api, Zustand-сховища, утиліти
+services/     робота зі статтями
+types/        спільні типи
+public/       іконки та зображення</code></pre><h3>10. Опис модулів: моя частина</h3><p><code>components/Creators</code> є асинхронним серверним компонентом. Він отримує шістьох авторів через <code>getAuthors(1, 6)</code>, обробляє помилку та не показує секцію, якщо даних немає. Картку автора <code>AuthorsItem</code> повторно використано зі сторінки авторів. Також я створив початкову версію <code>ModalErrorSave</code>; у фінальному коді команда використовує компонент <code>ErrorSaveModal</code>.</p><p class="cap"><b>Лістинг.</b> секція авторів, <code>Creators.tsx</code></p><pre><code>const Creators = async () =&gt; {
+  let topCreators: Author[] = [];
+
+  try {
+    const response = await getAuthors(1, 6);
+    topCreators = response.authors || [];
+  } catch (error) {
+    console.error(&quot;Failed to fetch top creators:&quot;, error);
+  }
+
+  if (topCreators.length === 0) {
+    return null;
+  }
+
+  return (
+    &lt;section className={styles.creators}&gt;
+      &lt;Container&gt;
+        &lt;div className={styles.header}&gt;
+          &lt;h2 className={styles.title}&gt;Top Creators&lt;/h2&gt;
+
+          &lt;Link href=&quot;/authors&quot; className={styles.link}&gt;
+            Go to all Creators
+            &lt;svg
+              className={styles.icon}
+              width=&quot;15&quot;
+              height=&quot;15&quot;
+              aria-hidden=&quot;true&quot;
+            &gt;
+              &lt;use href=&quot;/icons/sprite.svg#top-right&quot; /&gt;
+            &lt;/svg&gt;
+          &lt;/Link&gt;
+        &lt;/div&gt;
+
+        &lt;ul className={styles.list}&gt;
+          {topCreators.map((author) =&gt; (
+            &lt;AuthorsItem key={author._id} author={author}/&gt;
+          ))}
+        &lt;/ul&gt;
+      &lt;/Container&gt;
+    &lt;/section&gt;
+  );
+};</code></pre><h3>11. Висновки</h3><p>Отримано досвід роботи з Next.js, серверними компонентами, TypeScript і повторним використанням компонентів у великій кодовій базі.</p></section><section id="end"><h2>Загальні висновки</h2><p>Виконані проєкти охоплюють основні теми дисципліни: семантичну розмітку, адаптивну верстку, роботу з DOM і подіями, асинхронні запити до REST API, модульність, пагінацію, компонентний підхід React, хуки та типізацію. Індивідуальні проєкти показують повний цикл створення невеликого застосунку, а командні: роботу з Git, спільною кодовою базою та інтеграцію власних модулів.</p></section></main></div>
+</body>
+</html>
